@@ -4,7 +4,7 @@ Florent Folliard - Oscar Vivien
 
 >Une application de bureau complète développée avec Electron.js permettant de générer, jouer, sauvegarder et résoudre automatiquement des labyrinthes.
 
-### Fonctionnalités principales
+## Fonctionnalités principales
 
 - Système de comptes : Inscription et connexion sécurisées (Bcrypt + JWT).
 
@@ -18,7 +18,7 @@ Florent Folliard - Oscar Vivien
 
 - Panneau d'administration : Gestion des utilisateurs, des labyrinthes globaux et visualisation des statistiques.
  
-### Installation et Lancement (Mode Développement)
+## Installation et Lancement (Mode Développement)
 
 __Prérequis :__
 
@@ -45,7 +45,7 @@ npm run build
 
 L'exécutable se trouvera ensuite dans le dossier /dist généré à la racine.
 
-### Architecture Technique
+## Architecture Technique
 
 Cette application respecte l'architecture de sécurité stricte d'Electron en isolant les processus :
 
